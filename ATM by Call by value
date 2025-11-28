@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+void aw(int& b, int a) {
+    b=b-a;
+    cout<<"Remaining amount:"<<b<<endl;
+    
+}
+int main() {
+    int b,a;
+    cout<<"_______________________________________________"<<endl;
+    cout<<"        International Bank of America"<<endl;
+    cout<<"_______________________________________________"<<endl;
+    cout<<"Enter Balance:"<<endl;
+    cin>>b;
+    cout<<"Enter amount to withdraw:"<<endl;
+    cin>>a;
+    aw(b,a);
+    cout<<"Your main balance is also:"<<b;
+    
+    
+    
+     
+
+    return 0;
+}
